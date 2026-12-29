@@ -1,0 +1,5 @@
+# Preserve the exact bytes used by the experiment's freeze.json on checkout.
+api.py -text
+auditor.py -text
+run.py -text
+config.json -text

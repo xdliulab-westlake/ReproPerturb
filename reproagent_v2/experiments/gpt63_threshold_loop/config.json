@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "max_usd": 5,
+  "instruction": "Retrospective signed multi-label classification. Infer which items belong to this target from all provided data. Each item has three triples [positive score,negative score,Flow sign] in model order 43,44,45. Relative scores are not probabilities. Flow signs are contextual signals, not labels. Decide threshold, count and sign yourself. Return JSON only with fields {\"scale\":\"max\",\"aggregate\":\"mean\",\"threshold\":number,\"k\":integer,\"selected\":{\"item_id\":\"+\"},\"confidence\":number,\"uncertainty\":\"brief limits\",\"review\":boolean,\"rule\":\"brief rule and sign criterion\"}. Scale options per seed: max of pair (max), average of pair (mean), score matching that seed's Flow sign (flow), or score matching majority Flow sign (chosen_vote). Aggregate the three resulting values using mean, median, min or max. Pick your own scale and aggregate. Include if aggregate >= your threshold. Choose + or - independently using available evidence. Empty selection permitted. Confidence is 0 to 1. Review means further review needed. Use exact input IDs. If prior decisions exist, independently reconsider the original scores and previous audit, check marginal cases and disagreements. The audit reports observations only. You may keep or revise any decision, without forced changes. No outcome data is available. Return only concise summaries.",
+  "max_rounds": 3,
+  "ordering_seed": 20261229,
+  "scoring": "Per-task signed precision/recall and F1; direction accuracy over shared items; exact signed equality. Panel micro totals, own exact and class pass by any within-class match. Last valid vs first. N/A for unexecuted; no hindsight selection."
+}

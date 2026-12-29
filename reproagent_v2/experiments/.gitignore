@@ -1,0 +1,28 @@
+# Inputs, references and generated records stay outside the source release.
+/gpt63_*/.env*
+/gpt63_*/inputs.json
+/gpt63_*/freeze.json
+/gpt63_*/sealed.json
+/gpt63_*/reference/
+/gpt63_*/hypoblast_evaluation_only.json
+/gpt63_*/prompts/
+/gpt63_*/raw_responses/
+/gpt63_*/parsed_decisions/
+/gpt63_*/decisions/
+/gpt63_*/audits/
+/gpt63_*/logs/
+/gpt63_*/results/
+/gpt63_*/reasoning_summary.json
+/gpt63_*/report.md
+/gpt63_*/report.docx
+/gpt63_*/report.pdf
+/gpt63_*/*.zip
+/gpt63_*/*.tmp
+/gpt63_*.zip
+/gpt63_threshold_loop/special_6of6/
+
+# Materialized by the single-task preparation script.
+/gpt63_special_repeat/api.py
+/gpt63_special_repeat/auditor.py
+/gpt63_special_repeat/config.json
+/gpt63_special_repeat/run.py

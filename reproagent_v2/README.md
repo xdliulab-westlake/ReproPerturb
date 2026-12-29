@@ -2,6 +2,10 @@
 
 ReproAgent studies how to spend a limited number of queries to a frozen ReproPerturb predictor. The example uses one starting population (H4) and one target (Hypoblast-like cells). This directory adds an experimental search layer. The repository's existing training, inference and signed-34 ranking workflows are unchanged.
 
+## Select signed pathways from frozen scores
+
+The [threshold loop](experiments/gpt63_threshold_loop/README.md) asks a language model to choose a cutoff, count and signed set across 17 pathways. A deterministic audit flags disagreements for another round. The [single-task repeat](experiments/gpt63_special_repeat/README.md) uses the same rules with an optional API summary. Both experiments are separate from the candidate search below. The threshold loop includes offline tests with synthetic scores.
+
 ## Try the planner without data
 
 Use Python 3.10. From the repository root, run the following in a fresh environment.

@@ -4,7 +4,7 @@ ReproPerturb predicts how combinations of small molecules and proteins change ce
 
 [Source release v0.1.0](https://github.com/xdliulab-westlake/ReproPerturb/releases/tag/v0.1.0) · [Version history](CHANGELOG.md) · [Raw count matrix](https://huggingface.co/datasets/xdliulab-westlake/ReproPerturb)
 
-[ReproAgent v2](reproagent_v2/README.md) adds optional multi-round candidate search and offline evaluation using frozen ReproPerturb predictions.
+[ReproAgent v2](reproagent_v2/README.md) supports multi-round candidate search and an [audited pathway selection experiment](reproagent_v2/experiments/gpt63_threshold_loop/README.md) using frozen ReproPerturb predictions.
 
 ## How it works
 
